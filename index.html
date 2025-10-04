@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clasificador de Frutas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navegar">
+    <div class="logo">Clasificador de Frutas</div>
+    <nav>
+      <ol class="lista_menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#datos">Datos</a></li>
+        <li><a href="#modelo">Modelo</a></li>
+      </ol>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="card">
+      <h1>Proyecto</h1>
+      <p>
+        Usamos <strong>alto</strong>, <strong>ancho</strong>, <strong>peso</strong> y
+        <strong>grosor de cáscara</strong> para clasificar <em>manzana</em>, <em>plátano</em> y <em>naranja</em>.
+      </p>
+    </section>
+
+    <section id="datos" class="card">
+      <h2>Dataset</h2>
+      <p>Descarga el archivo CSV del proyecto:</p>
+      <p><a class="btn" href="../data/frutas.csv" download>Descargar frutas.csv</a></p>
+      <ul class="listita">
+        <li>Columnas: <code>alto</code>, <code>ancho</code>, <code>peso</code>, <code>grosor_cascara</code>, <code>tipo_fruta</code></li>
+        <li>Clases: <code>manzana</code>, <code>plátano</code>, <code>naranja</code></li>
+      </ul>
+    </section>
+
+    <section id="modelo" class="card">
+      <h2>Cómo correr el modelo</h2>
+      <ol class="pasos">
+        <li>Abrir terminal en la carpeta del proyecto.</li>
+        <li>Activar entorno y dependencias:
+          <pre><code>py -m venv .venv
+.venv\Scripts\activate
+pip install scikit-learn pandas numpy</code></pre>
+        </li>
+        <li>Ejecutar:
+          <pre><code>python mlp_frutas.py</code></pre>
+        </li>
+      </ol>
+      <p>El script imprime <em>Accuracy</em>, matriz de confusión y reporte por clase.</p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <small>Hecho en VS Code • Git/GitHub</small>
+  </footer>
+</body>
+</html>

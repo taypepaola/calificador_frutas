@@ -1,0 +1,41 @@
+/* Reset básico */
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%}
+body{font-family:system-ui, Arial, Helvetica, sans-serif;line-height:1.5;background:#f7fbff;color:#14213d}
+
+/* Barra superior */
+.navegar{
+  position:sticky;top:0;z-index:10;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:14px 18px;background:#ffffffcc;backdrop-filter:blur(6px);
+  border-bottom:2px solid #a2d2ff;
+}
+.logo{font-size:20px;font-weight:700}
+.lista_menu{display:flex;gap:14px;list-style:none}
+.lista_menu a{color:#14213d;text-decoration:none;padding:6px 8px;border-radius:10px}
+.lista_menu a:hover{background:#e8f3ff}
+
+/* Layout */
+main{width:92%;max-width:960px;margin:22px auto 60px}
+.card{
+  background:#ffffff;border:1px solid #e6eefb;
+  padding:18px;border-radius:16px;margin-bottom:18px;
+  box-shadow: 0 4px 14px rgba(0,0,0,.05);
+}
+.card h1,.card h2{margin-bottom:8px}
+.card p{margin:6px 0 10px}
+
+/* Listas/btn */
+.listita{margin-left:18px}
+.listita li{margin:4px 0}
+.pasos{margin-left:18px}
+.pasos li{margin:8px 0}
+
+.btn{
+  display:inline-block;
+  padding:8px 12px;border-radius:10px;
+  text-decoration:none;border:1px solid #a2d2ff;
+}
+
+/* Footer */
+.pie{width:92%;max-width:960px;margin:0 auto 24px;color:#577399}
